@@ -1,0 +1,2 @@
+# People who have contributed to this project (see AUTHORS.txt for copyright holders).
+James Holdsworth (design direction, source photography)

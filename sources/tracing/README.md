@@ -1,0 +1,1 @@
+Provenance scripts: unwrap and trace the calendar lettering, draw the extra glyphs, and write the UFO (build_ufo.py → kern.py → info.py). They expect the original photographs and intermediate images from the restoration project, which are not included.

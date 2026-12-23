@@ -1,0 +1,9 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@TopMarks = [acutecomb brevecomb caroncomb circumflexcomb commaturnedabovecomb dieresiscomb dotaccentcomb gravecomb hungarumlautcomb macroncomb ringcomb tildecomb];
+lookup DOTLESS { sub i by idotless; sub j by jdotless; sub iogonek by iogonek.dotless; } DOTLESS;
+feature ccmp {
+  lookupflag UseMarkFilteringSet @TopMarks;
+  sub [i j iogonek]' lookup DOTLESS @TopMarks;
+} ccmp;

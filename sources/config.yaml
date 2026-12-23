@@ -1,0 +1,8 @@
+sources:
+  - FortescueKalender-Regular.ufo
+familyName: "Fortescue Kalender"
+buildVariable: false
+buildStatic: true
+buildOTF: false
+buildWebfont: false
+outputDir: "../fonts"

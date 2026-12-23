@@ -1,0 +1,5 @@
+sources/.ninja_log
+sources/build.ninja
+*.pyc
+__pycache__/
+.DS_Store
